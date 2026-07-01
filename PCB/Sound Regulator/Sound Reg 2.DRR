@@ -1,0 +1,28 @@
+----------------------------------------------------------------------------------------------------------------------------------
+NCDrill File Report For: Sound Reg 2.PcbDoc   10/24/2025  10:55:28 PM
+----------------------------------------------------------------------------------------------------------------------------------
+
+Layer Pair : Top Layer to Bottom Layer
+ASCII RoundHoles File : Sound Reg 2-RoundHoles.TXT
+ASCII SlotHoles File : Sound Reg 2-SlotHoles.TXT
+
+Tool       Hole Size               Hole Tolerance               Hole Type       Hole Count   Plated         Tool Travel
+----------------------------------------------------------------------------------------------------------------------------------
+T1      0.711mm (28mil)                                           Round             2         PTH        229.81mm (9.05inch)
+T2      0.8mm (31mil)                                             Round             8         PTH        38.50mm (1.52inch)
+T3      0.85mm (33mil)                                            Round             54        PTH        424.30mm (16.70inch)
+T4      0.9mm (35mil)                                             Round             98        PTH        603.42mm (23.76inch)
+T5      1mm (39mil)                                               Round             23        PTH        291.90mm (11.49inch)
+T6      1.1mm (43mil)                                             Round             3         PTH        5.08mm (0.20inch)
+T7      1.15mm (45mil)                                            Round             22        PTH        260.40mm (10.25inch)
+T8      1.2mm (47mil)                                             Round             3         PTH        5.08mm (0.20inch)
+T9      1.2mm (47mil)                                             Slot              10        PTH        153.09mm (6.03inch)
+T10     1.32mm (52mil)                                            Round             3         PTH        10.00mm (0.39inch)
+T11     1.5mm (59mil)                                             Round             3         PTH        17.00mm (0.67inch)
+T12     1.55mm (61mil)                                            Round             6         NPTH       69.39mm (2.73inch)
+T13     1.8mm (71mil)                                             Round             7         NPTH       151.00mm (5.94inch)
+T14     2.75mm (108mil)                                           Round             4         NPTH       310.79mm (12.24inch)
+----------------------------------------------------------------------------------------------------------------------------------
+Totals                                                                              246
+
+Total Processing Time (hh:mm:ss) : 00:00:00
