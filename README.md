@@ -13,3 +13,5 @@ This project was completed as part of the **EN2091 – Laboratory Practice and P
 * 📄 Circuit diagrams and other relevant project documents
 
 ⭐ Feel free to explore the repository and use the resources for learning or reference.
+
+**Before running the simulation save the files insede "Audio files" folder to the simulation folder**
